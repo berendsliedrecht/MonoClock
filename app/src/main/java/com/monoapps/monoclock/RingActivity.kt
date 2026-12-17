@@ -19,6 +19,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.monoapps.monoclock.ui.systemTypography
 import com.mudita.mmd.ThemeMMD
 import com.mudita.mmd.components.buttons.OutlinedButtonMMD
 import com.mudita.mmd.components.text.TextMMD
@@ -32,7 +33,7 @@ class RingActivity : ComponentActivity() {
         // would pop the PIN pad as soon as the alarm rings.
         setShowWhenLocked(true)
         setTurnScreenOn(true)
-        setContent { ThemeMMD { RingScreen() } }
+        setContent { ThemeMMD(typography = systemTypography) { RingScreen() } }
     }
 
     private fun serviceAction(action: String) {

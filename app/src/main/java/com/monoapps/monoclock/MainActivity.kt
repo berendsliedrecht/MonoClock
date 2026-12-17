@@ -43,6 +43,7 @@ import com.monoapps.monoclock.ui.AlarmEditScreen
 import com.monoapps.monoclock.ui.AlarmTab
 import com.monoapps.monoclock.ui.StopwatchTab
 import com.monoapps.monoclock.ui.TimerTab
+import com.monoapps.monoclock.ui.systemTypography
 import com.mudita.mmd.ThemeMMD
 import com.mudita.mmd.components.nav_bar.NavigationBarItemMMD
 import com.mudita.mmd.components.nav_bar.NavigationBarMMD
@@ -66,7 +67,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         handleClockIntent(intent)
-        setContent { ThemeMMD { App() } }
+        setContent { ThemeMMD(typography = systemTypography) { App() } }
     }
 
     override fun onNewIntent(intent: Intent) {
